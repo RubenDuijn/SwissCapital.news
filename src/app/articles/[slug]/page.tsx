@@ -43,7 +43,7 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
       type: "article",
       url: canonicalUrl,
       siteName: "SwissCapital.news",
-      publishedTime: new Date(article.publishedAt).toISOString(),
+      publishedTime: new Date(`${article.publishedAt} UTC`).toISOString(),
     },
     twitter: {
       card: "summary_large_image",
@@ -54,6 +54,11 @@ export async function generateMetadata({ params }: ArticlePageProps): Promise<Me
 }
 
 function renderParagraphWithLinks(paragraph: string, key: string) {
+  const heading = /^##\s+(.+)$/.exec(paragraph);
+  if (heading) {
+    return <h2 key={key} className="mt-10 font-serif text-2xl leading-tight text-ink md:text-3xl">{heading[1]}</h2>;
+  }
+
   const scenarioTable = parseScenarioTable(paragraph);
   if (scenarioTable) {
     return (

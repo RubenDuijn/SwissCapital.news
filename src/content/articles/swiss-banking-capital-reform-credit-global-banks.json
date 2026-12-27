@@ -1,0 +1,76 @@
+{
+  "slug": "swiss-banking-capital-reform-credit-global-banks",
+  "title": "The Capital Buffer and the Credit Question",
+  "dek": "Switzerland's post-Credit Suisse reforms place capital, supervision and liquidity on different legal tracks. The balance between resilience and the cost of credit remains contested.",
+  "topic": "Wealth & Capital",
+  "author": "SwissCapital Analysis",
+  "authorNote": "An analysis of the status and potential system-wide implications of Switzerland's post-Credit Suisse banking reforms.",
+  "publishedAt": "December 27, 2026",
+  "readTime": "6 min read",
+  "format": "Analytical Essay",
+  "imageAlt": "The Swiss financial district viewed as part of a global banking network",
+  "body": [
+    "The Swiss response to Credit Suisse is often reduced to the amount of additional capital UBS might need. The more consequential question is where that capital sits. A global bank's Swiss parent can suffer a loss on a foreign subsidiary even when that subsidiary has capital of its own. A stronger parent buffer may give the group more room to sell or restructure a business in a crisis. It can also change the economics of holding those businesses, with possible effects on shareholders, clients and lending.",
+    "The public debate combines three measures with different legal status: a Banking Act proposal on foreign participations, amendments to the Capital Adequacy Ordinance already adopted by the Federal Council, and a separate consultation on supervision and liquidity. Their effects cannot be added as if they were three independent capital bills.",
+    "## The bill and the parliamentary question",
+    "In [April 2026](https://www.admin.ch/en/newnsb/_9e8qd5sXEzLww7dK3H_9), the Federal Council proposed that systemically important banks fully back the carrying value of foreign subsidiary participations with common equity tier 1 capital, or CET1, at the Swiss parent. Today, the government says, around half can be financed with debt. Its rationale is that a loss or disposal of a foreign business should not immediately undermine the parent's capital ratios and its ability to act before a crisis reaches resolution.",
+    "The executive's 100% proposal is not the only parliamentary position. [SRF reported on 24 November](https://www.srf.ch/news/schweiz/bankenregulierung-kommission-bestaetigt-bei-lex-ubs-eigenkapital-von-90-prozent) that the Council of States had supported 90% and the National Council's economic committee recommended the same level by 13 votes to 12, with other options proposed by minorities. On 11 December, [Keystone-SDA reported](https://www.swissinfo.ch/ger/strittige-eigenmittelregeln-f%c3%bcr-ubs-erst-im-fr%c3%bchling-im-nationalrat/92527685) that parliamentary services had confirmed the National Council debate was postponed to the March 2027 spring session. As of that report, the National Council had not made its decision; the committee recommendation was not a plenary vote or a final law.",
+    "That gap also limits the use of the government's financial estimates. The April release says the ordinance's capital increase already covers part of the statutory foreign-participation requirement. In that combined regulatory context, the authorities estimated that the new regulations would strengthen UBS's parent-bank CET1 by approximately USD 20 billion under the status quo. Had they been introduced on 1 January 2026, the actual shortfall would have been around USD 9 billion. Neither number isolates the Banking Act bill from the ordinance, and the release does not recalculate them for the later 90% parliamentary position.",
+    "The Federal Council also calculated that UBS Group's possible CET1 ratio after all measures would be 15.5%, about 1.1 percentage points above its fourth-quarter 2025 level and within its stated range for international peers. This is a group-level pro-forma scenario, not the parent-bank shortfall, an observed post-reform ratio or a forecast of the cost of a 90% rule. None of the three figures is a demand to raise USD 20 billion in cash or evidence of an equal reduction in lending.",
+    "[UBS disputed](https://www.ubs.com/global/sc/media/display-page-ndp/en-20260422-regulatory-update.html) the Federal Council's pro-forma ratio and peer comparison as misleading. Using its own assumptions, the bank presented a higher estimate of the implied minimum group ratio after the measures. These are interested parties' calculations with different formulations; the cited statements do not reconcile their definitions. Neither is an independently validated comparison.",
+    "The [SNB's July Financial Stability Report](https://www.snb.ch/en/particular/landing-pages/fsb-2026) offers another perspective: including reserves, it says UBS already had sufficient capital to meet the proposed full-backing requirements. The statements use different dates and formulations; the Federal Council's release does not provide an equivalent explanation of reserves. They should not be presented as identical calculations or as proof of a contradiction without a fuller reconciliation. Both are institutional assessments, not the final capital rule.",
+    "## Three legal clocks",
+    "The ordinance amendments have a firmer status. The Federal Council adopted them in April and scheduled them to enter into force on 1 January 2027, without a parliamentary decision. For software held by systemically important banks, the government sets a maximum three-year amortisation period and a separate two-year transition for regulatory treatment. It did not proceed at that time with full CET1 backing for deferred tax assets or the proposed changes to additional tier 1 instruments. The effective date, amortisation period and transition are distinct.",
+    "The third track is the [August 2026 consultation](https://www.finma.ch/en/news/2026/08/20260812-mm-tbtf/) on governance, supervisory powers, recovery and resolution, and preparations for central-bank liquidity support. It closed on 19 November; that did not enact its proposals. The [Federal Department of Finance](https://www.efd.admin.ch/en/tbtf-en) describes a further dispatch planned for the following year and legislation entering into force no earlier than the start of 2029. Those are departmental plans, not proof of passage. The Federal Council's proposed seven-year transition for the foreign-participation bill is likewise conditional on parliamentary timing and final legislation.",
+    "## Who bears the cost?",
+    "The stability case is strongest at the parent-subsidiary boundary. If the parent's loss-absorbing capital better reflects its foreign investments, it may retain more options when a subsidiary weakens. Higher equity cannot prevent a subsidiary's losses, and its effectiveness depends on the bank's structure, supervision and the actions available in a crisis. But a parent better able to absorb a write-down could reduce reliance on emergency public intervention.",
+    "The counterargument is not that equity vanishes from the economy. It is that tighter requirements can alter returns and incentives. A bank may retain earnings, adjust distributions, reorganise businesses or change the price and quantity of risk it takes. The [Swiss Bankers Association](https://www.swissbanking.ch/en/media-politics/press-releases/banking-stability-the-sba-calls-for-fundamental-corrections-to-reform-package) argues that excessive cumulative requirements could make credit more expensive or restrict supply and weaken competitiveness. That is an industry forecast, not an observed effect of the package. FINMA supports stronger preventive and resolution powers; its position is an institutional assessment rather than proof of their eventual effect.",
+    "The association also argues that the Credit Suisse crisis exposed deficiencies in the use of existing supervisory instruments rather than primarily a shortage of powers. FINMA argues that additional preventive and crisis tools are needed. Neither position alone establishes what caused the failure or how the proposed powers would perform in a future crisis.",
+    "The Federal Council expects costs attributed to foreign business not to be passed to Swiss clients if financing costs follow the activities that cause them. That assumption is economically important but not a guarantee of how UBS will price credit or allocate capital internally. Conversely, a higher parent buffer does not mechanically remove the same amount from domestic lending: the outcome depends on the bank's response and on competing lenders.",
+    "The SNB's 2026 Financial Stability Report says Swiss loans continued to grow and banks had significant lending capacity, though capacity differed considerably across banks. Those system-wide observations predate the ordinance's scheduled start and do not test the prospective measures. A serious evaluation would compare new lending, prices and underwriting standards across affected and less-affected banks, allowing for interest rates, borrower demand and the business cycle. Aggregate loan growth alone could hide pressure on particular borrowers; a later slowdown alone would not prove the regulation caused it.",
+    "Switzerland is trying to place more of a global bank's foreign risk where its Swiss parent can bear it, while retaining a competitive financial centre and reliable domestic credit. Whether the calibration succeeds will depend on the final law and on implementation, not on one headline estimate. As of the 11 December report, the rule being assessed remained subject to parliamentary decisions."
+  ],
+  "pullQuote": "Capital rules map where losses are expected to land and who is expected to absorb them.",
+  "references": [
+    {
+      "title": "Federal Council: Banking Act dispatch and ordinance, 22 April 2026",
+      "source": "Federal Council",
+      "href": "https://www.admin.ch/en/newnsb/_9e8qd5sXEzLww7dK3H_9"
+    },
+    {
+      "title": "UBS: regulatory update, 22 April 2026",
+      "source": "UBS",
+      "href": "https://www.ubs.com/global/sc/media/display-page-ndp/en-20260422-regulatory-update.html"
+    },
+    {
+      "title": "SRF: National Council committee recommendation, 24 November 2026",
+      "source": "SRF",
+      "href": "https://www.srf.ch/news/schweiz/bankenregulierung-kommission-bestaetigt-bei-lex-ubs-eigenkapital-von-90-prozent"
+    },
+    {
+      "title": "Keystone-SDA via SWI swissinfo.ch: National Council debate postponed, 11 December 2026",
+      "source": "SWI swissinfo.ch",
+      "href": "https://www.swissinfo.ch/ger/strittige-eigenmittelregeln-f%c3%bcr-ubs-erst-im-fr%c3%bchling-im-nationalrat/92527685"
+    },
+    {
+      "title": "SNB: Financial Stability Report 2026, 2 July 2026",
+      "source": "SNB",
+      "href": "https://www.snb.ch/en/particular/landing-pages/fsb-2026"
+    },
+    {
+      "title": "FINMA: consultation drafts, 12 August 2026",
+      "source": "FINMA",
+      "href": "https://www.finma.ch/en/news/2026/08/20260812-mm-tbtf/"
+    },
+    {
+      "title": "Federal Department of Finance: Too Big To Fail, 1 September 2026",
+      "source": "Federal Department of Finance",
+      "href": "https://www.efd.admin.ch/en/tbtf-en"
+    },
+    {
+      "title": "Swiss Bankers Association: consultation response, 19 November 2026",
+      "source": "Swiss Bankers Association",
+      "href": "https://www.swissbanking.ch/en/media-politics/press-releases/banking-stability-the-sba-calls-for-fundamental-corrections-to-reform-package"
+    }
+  ]
+}

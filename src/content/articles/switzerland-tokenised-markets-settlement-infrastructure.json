@@ -1,0 +1,75 @@
+{
+  "slug": "switzerland-tokenised-markets-settlement-infrastructure",
+  "title": "Switzerland’s Tokenised Markets: Settlement Rails Advance, Scale Remains Unproven",
+  "dek": "A licensed trading facility, a central-bank-money pilot and an exploratory ledger address different parts of settlement. Their existence is not yet evidence of a liquid new capital market.",
+  "topic": "Markets & Research",
+  "author": "SwissCapital Analysis",
+  "authorNote": "Institutional research desk",
+  "publishedAt": "December 27, 2026",
+  "readTime": "5 min read",
+  "format": "Analytical Essay",
+  "imageAlt": "Swiss financial district connected to bank and central-bank settlement systems",
+  "body": [
+    "Switzerland has moved beyond asking whether a security can be represented on a distributed ledger. A regulated trading facility has been licensed, an institutional pilot uses wholesale central-bank money, and a link connects a digital-asset venue to the existing Swiss payments system. These are real but distinct developments. None, on its own, demonstrates that a deep cross-border market has formed.",
+    "The distinction matters for capital allocation. A transaction can settle using a new technology without attracting another investor, increasing secondary-market turnover or lowering an issuer's financing costs. The economic test is whether the surrounding legal, operational and liquidity arrangements make institutions choose the new route repeatedly over the systems they already use.",
+    "## Two ways to settle",
+    "The [Swiss National Bank's Project Helvetia](https://www.snb.ch/en/the-snb/mandates-goals/payment-transactions/projekt_helvetia) compares two ways to coordinate the securities and cash sides of a transaction. In an integrated model, tokenised assets and wholesale central bank digital currency, or wCBDC, exist on the same distributed-ledger infrastructure. In a synchronised model, the asset remains on a separate ledger while a link coordinates its transfer with conventional central-bank money in Swiss Interbank Clearing (SIC), Switzerland's real-time gross settlement system.",
+    "Each design places a different burden on participants. The integrated approach requires eligible institutions to join and manage liquidity on the shared platform. The link keeps the cash leg in SIC but depends on coordination across systems. Both seek delivery against payment; the cited descriptions do not establish which is cheaper or more resilient at sustained scale.",
+    "The SNB says it issues wCBDC on SIX's regulated Digital Asset Platform under the Helvetia pilot. Participating institutions need an SNB sight-deposit account, admission to SIC and onboarding on the SIX platform. This is a bounded wholesale arrangement, not a retail digital franc or a commitment to permanent issuance. Separately, the SNB says SeturionX uses the RTGS link in a production environment: DLT assets settle on public Ethereum and the cash leg in SIC.",
+    "[FINMA licensed BX Digital](https://www.finma.ch/en/news/2025/03/20250318-mm-dlt-handelssystem/) as its first DLT trading facility in March 2025. BX Digital applied as a small facility subject to regulatory thresholds. FINMA described an offer aimed at supervised participants, usually banks, and said the facility did not provide custody of DLT securities. The [operator later announced](https://seturionx.com/en/bx-digital-becomes-seturionx/) that BX Digital would operate under the brand name SeturionX from 15 September 2026. The announcement says the change applies to the brand and that products and services remain unchanged; it does not, by itself, establish a separate licence or a legal transaction. Authorisation and a production-environment link are not measures of active trading or market depth.",
+    "The pilot horizon also needs careful attribution. The SNB's undated project page says Helvetia will continue until at least June 2028. Its [June 2025 release](https://www.snb.ch/en/publications/communication/press-releases/2025/pre_20250630) gave at least mid-2027 and expressly disclaimed a permanent issuance commitment. An undated [SIX page](https://www.six-group.com/en/products-services/securities-services/digital-assets/digital-securities.html) still says at least June 2027, with possible extension. These are minimum horizons: an earlier statement can coexist with a later extension, but the reviewed pages do not establish the sequence or a definitive end date.",
+    "## What a cross-border prototype proves",
+    "The [BIS Project Agorá page](https://www.bis.org/project/agora) describes a shared prototype for wholesale cross-border payments using tokenised central-bank reserves and commercial-bank deposits. In July 2026, it reports, 28 financial institutions and central banks completed approximately CHF 800,000 of real-value transactions across 17 scenarios and 30 transactions. The reported average time from payment initiation to settlement was approximately 80 seconds. The BIS says instructions were submitted after participants completed compliance checks; the figure should not be read as timing the entire funding, compliance and redemption process.",
+    "The integration boundary matters. The BIS says the prototype was not integrated with existing RTGS and core-banking systems. It also says test transactions interacted with those systems using ISO 20022 payment and reporting standards. In the described setup, reserve issuance was triggered outside the test environment, typically following a payment to a dedicated RTGS account; redemptions were subsequently settled through RTGS. Interactions therefore occurred around the test environment without establishing full integration of the prototype into ordinary banking operations.",
+    "The exercise used defined intraday windows, a runbook and manual steps, including some approvals. It was real-value testing under controlled conditions, not routine production traffic or a like-for-like comparison with the full cost and risk of correspondent banking. The BIS page displays a May 2026 last-updated date while describing July testing; the update chronology is unresolved.",
+    "The [Swiss Financial Ledger project announced in November](https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2) is another step, but not a launched service. The SNB and participating institutions are exploring a platform for domestic and cross-border transactions on which central-bank money, commercial-bank money and securities could interact. The SNB explicitly says the study should not be read as a commitment to launch the ledger or issue tokenised central-bank money.",
+    "## The capital-market test",
+    "Faster or more coordinated settlement could reduce some exposures and reconciliation work. It does not settle who may own an asset across borders, how tax and insolvency rules apply, who supplies foreign exchange or how anti-money-laundering obligations are met. Those questions determine whether a technical connection becomes a usable market.",
+    "Banks therefore have reasons both to participate and to be cautious. They can potentially combine custody, compliance, cash management and collateral services with a new settlement route. They may also have to operate parallel systems while transaction volumes are too thin to recover integration and legal costs. A platform's marketing description is not independent proof of lower costs, broader participation or sustained liquidity.",
+    "[SIX's register of digital securities](https://www.six-group.com/en/products-services/securities-services/digital-assets/digital-securities/main-register.html) lists multiple securities but does not report secondary-market turnover. A plausible near-term outcome is continued use of selected institutional DLT applications alongside SIC, but the available evidence does not establish their eventual scale or relative economics. A Swiss Financial Ledger would require a separate launch decision. Evidence of sustained issuance over time and across issuers, active participants, secondary-market turnover, production integration, operating costs and settlement failures would strengthen or weaken the case for broader use. The relevant comparison is with the full service and risk profile of existing infrastructure, not an isolated prototype benchmark.",
+    "Switzerland's progress is best understood as regulated infrastructure development with meaningful but unproven consequences for capital flows. The question is no longer only whether a token can represent a security. It is whether institutions can use the rails often enough, with sufficient liquidity and reliable safeguards, to justify the investment."
+  ],
+  "pullQuote": "Settlement infrastructure can change how a transaction completes; it cannot by itself create the market around it.",
+  "references": [
+    {
+      "title": "SNB: Project Helvetia, undated project page",
+      "source": "SNB",
+      "href": "https://www.snb.ch/en/the-snb/mandates-goals/payment-transactions/projekt_helvetia"
+    },
+    {
+      "title": "FINMA: first DLT trading facility licence, 18 March 2025",
+      "source": "FINMA",
+      "href": "https://www.finma.ch/en/news/2025/03/20250318-mm-dlt-handelssystem/"
+    },
+    {
+      "title": "SeturionX: BX Digital becomes SeturionX, undated operator announcement",
+      "source": "SeturionX",
+      "href": "https://seturionx.com/en/bx-digital-becomes-seturionx/"
+    },
+    {
+      "title": "SNB: Helvetia extension, 30 June 2025",
+      "source": "SNB",
+      "href": "https://www.snb.ch/en/publications/communication/press-releases/2025/pre_20250630"
+    },
+    {
+      "title": "SIX: Digital Securities, undated operator page",
+      "source": "SIX",
+      "href": "https://www.six-group.com/en/products-services/securities-services/digital-assets/digital-securities.html"
+    },
+    {
+      "title": "BIS: Project Agorá, page displaying a 27 May 2026 update date and reporting July tests",
+      "source": "BIS",
+      "href": "https://www.bis.org/project/agora"
+    },
+    {
+      "title": "SNB: exploratory Swiss Financial Ledger, 24 November 2026",
+      "source": "SNB",
+      "href": "https://www.snb.ch/en/publications/communication/press-releases/2026/pre_20261124_2"
+    },
+    {
+      "title": "SIX: Central Securities Register, undated",
+      "source": "SIX",
+      "href": "https://www.six-group.com/en/products-services/securities-services/digital-assets/digital-securities/main-register.html"
+    }
+  ]
+}

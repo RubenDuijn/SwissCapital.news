@@ -1,0 +1,65 @@
+{
+  "slug": "switzerland-ai-compute-research-infrastructure",
+  "title": "Switzerland’s AI Infrastructure Is a Research Platform, Not a Sovereign Stack",
+  "dek": "Shared computing and open research can give smaller teams access to capabilities otherwise concentrated in a few firms. The strategic return depends on allocation, reuse and the resilience of an international supply chain.",
+  "topic": "Technology & AI",
+  "author": "SwissCapital Analysis",
+  "authorNote": "Technology, capital and strategic infrastructure",
+  "publishedAt": "December 27, 2026",
+  "readTime": "5 min read",
+  "format": "Analytical Essay",
+  "imageAlt": "Swiss research institutions linked to a supercomputer and electricity transmission lines",
+  "body": [
+    "Switzerland's AI strategy is an attempt to convert access to scarce computing infrastructure into a national research advantage. Its wager is not that a university supercomputer can reproduce every layer of a large technology company's business. It is that shared capacity, research teams and open outputs can make advanced work possible for institutions that could not justify the same infrastructure alone.",
+    "That is a plausible strategy for a small, internationally connected economy. It is also a demanding one: compute must reach capable teams in time, outputs must be usable by others, and the hardware and power on which the platform depends must remain available. Operating a system in Switzerland can provide useful autonomy over access and research priorities, but it is not the same as controlling the entire supply chain.",
+    "## Access as an institutional advantage",
+    "The [EPFL AI Center](https://ai.epfl.ch/research/swiss-ai-initiative/) says ETH Zurich and EPFL created the Swiss National AI Institute, which operates the Swiss AI Initiative and coordinates research enabled by the Alps supercomputer. Its scientific leads work with participating research groups. The institution matters because a processor alone does not produce a model: teams also need data, software, engineering skills and a way to collaborate.",
+    "The initiative's allocation rules show how it proposes to turn a shared asset into projects. The EPFL page says 10–20 million GPU hours were to be distributed in 2026; it also retains a separate 2025 distribution reference. It describes twice-yearly calls for large projects requesting more than 500,000 GPU hours, with a one-year project duration, and marks the fourth call closed. It lists small grants of approximately 50,000 GPU hours with rolling review and six months' access to Alps. Large projects need a key participant from the ETH Domain; for small grants that participant can instead be from a Swiss academic institution. Teams are asked to aim for open-science outputs.",
+    "These are published plans and eligibility rules, not a verified accounting of the hours awarded or used. Their design nevertheless has a clear economic logic. Eligible smaller groups can apply for shared capacity whose purchase, operation and engineering would be difficult to finance independently. Pooling creates an opportunity to train, evaluate or adapt models at a scale that might otherwise be concentrated among organisations with large computing budgets. The published rules do not show whether successful applicants lacked viable alternatives or how much usable time they received.",
+    "Access is not the same as equality. Scheduled calls, the ETH Domain condition for large grants and fixed project windows favour teams able to assemble eligible collaborators and plan around allocation decisions. A cloud customer may be able to buy capacity more flexibly, subject to availability and price. The sources do not provide comparable costs, queue times or success rates, so neither route can be declared cheaper or more productive. The institutional question is whether the shared route brings strong projects into reach that would otherwise be excluded.",
+    "## From a research input to a reusable asset",
+    "The case is stronger when the infrastructure produces something others can build on. [ETH Zurich reports](https://ai.ethz.ch/news-and-events/ai-center-news/2026/07/apertus-15-building-the-next-generation-of-open-ai-infrastructure.html) that ETH, EPFL and the Swiss National Supercomputing Centre released Apertus 1.5 in July 2026, trained on Alps and available under an Apache 2.0 licence. ETH describes the model's training data, code and development process as open, enabling research and commercial adaptation. Openness is a stated property of the release, not evidence that every downstream use is safe, economical or successful.",
+    "Earlier reuse examples predate the July 2026 Apertus 1.5 release. [EPFL's MeditronFO project](https://actu.epfl.ch/news/epfl-launches-the-world-s-first-fully-open-medic-2/) says it adapted several open base models, including an earlier Apertus model, for medical-model research. EPFL says the Swiss AI Initiative provided computing infrastructure and funding for the work, while clinical trials were being prepared. This shows a research pathway from a shared model to a specialised tool; it does not establish improved patient outcomes or widespread clinical deployment.",
+    "A second pathway is local adaptation. In March, [CSCS reported](https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino) that a Ticino company had adapted the smaller Apertus model for an in-house cantonal translation tool, with an initial employee test planned. The example illustrates how an open foundation can support local expertise and deployment choices. It does not establish adoption at scale or prove that the local solution is cheaper than alternatives.",
+    "Such reuse can compound: a team that can inspect a model and its training methods may adapt it to a language, a public service or a specialised research field rather than starting from zero. Skills and tools developed around that process can move between universities, public institutions and firms. These are potential spillovers, not a measured national return. Openness also allows benefits to flow abroad and can reduce exclusivity for commercial partners; Switzerland's gain depends on its capacity to use and develop the common asset, not on keeping all of its benefits inside the country.",
+    "## The capital, hardware and energy boundary",
+    "The EPFL page describes CHF 20 million in ETH Domain backing, additional compute commitments and third-party support. Compute time is an in-kind research input, not a cash return. The disclosed backing should not be mistaken for the full cost of building, powering and replacing Alps, or for a complete programme budget.",
+    "[CSCS describes Alps](https://www.cscs.ch/computers/alps/) as a general-purpose research infrastructure with geographically distributed sites. It says this arrangement allows geographically redundant services, which could mitigate some site-specific disruptions. Its published configuration includes NVIDIA Grace-Hopper/H100 hardware, AMD processors and an HPE Cray interconnect. These named suppliers illustrate why domestic operation is not hardware sovereignty. The specifications do not establish a current shortage or quantify replacement options, but procurement, maintenance and future upgrades depend on international components and suppliers. Shared scale can concentrate the consequences of a disruption even as it makes specialist infrastructure available to more users.",
+    "Power is a similarly practical boundary. Large-scale compute needs reliable electricity, cooling and grid connections throughout its useful life. [Swissgrid's Strategy 2027](https://www.swissgrid.ch/en/home/about-us/strategy/strategy.html) calls for grid transfer capacity to grow with demand. It is national planning context, not evidence that Alps currently faces an electricity shortage. Expansion plans need to consider power availability and cost alongside hardware procurement; neither the strategy nor the cited CSCS specification establishes the initiative's actual energy bill or consumption.",
+    "The investment test is therefore not a national ranking or a single GPU-hour announcement. Across allocation rounds, the relevant evidence is who receives and uses compute, how long access takes, which outputs are released and reused, and whether support persists through equipment and energy cycles. Broad access with reusable results would strengthen the case for shared infrastructure. Concentrated awards, weak reuse or unstable support would weaken it.",
+    "Switzerland's distinctive opportunity is to make a common research platform more valuable than its individual machines: a place where institutions pool scarce capacity, smaller teams can compete for access, and open work becomes an input to further research and applications. Apertus and MeditronFO demonstrate parts of that pathway. The durable economic return—and the resilience of the international systems supporting it—remain to be established."
+  ],
+  "pullQuote": "Governed access turns shared compute into an opportunity; reusable research is what can turn that opportunity into lasting capability.",
+  "references": [
+    {
+      "title": "EPFL AI Center: Swiss AI Initiative, undated programme page",
+      "source": "EPFL AI Center",
+      "href": "https://ai.epfl.ch/research/swiss-ai-initiative/"
+    },
+    {
+      "title": "ETH AI Center: Apertus 1.5, 24 July 2026",
+      "source": "ETH AI Center",
+      "href": "https://ai.ethz.ch/news-and-events/ai-center-news/2026/07/apertus-15-building-the-next-generation-of-open-ai-infrastructure.html"
+    },
+    {
+      "title": "EPFL: MeditronFO, 17 June 2026",
+      "source": "EPFL",
+      "href": "https://actu.epfl.ch/news/epfl-launches-the-world-s-first-fully-open-medic-2/"
+    },
+    {
+      "title": "CSCS: Apertus translation tool for Ticino, 17 March 2026",
+      "source": "CSCS",
+      "href": "https://www.cscs.ch/science/computer-science-hpc/2026/apertus-powers-in-house-ai-translation-for-ticino"
+    },
+    {
+      "title": "CSCS: Alps, undated infrastructure page",
+      "source": "CSCS",
+      "href": "https://www.cscs.ch/computers/alps/"
+    },
+    {
+      "title": "Swissgrid: Strategy 2027, undated strategy page",
+      "source": "Swissgrid",
+      "href": "https://www.swissgrid.ch/en/home/about-us/strategy/strategy.html"
+    }
+  ]
+}
