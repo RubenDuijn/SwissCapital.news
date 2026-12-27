@@ -1,12 +1,27 @@
+import type { Metadata } from "next";
 import Link from "next/link";
 import { ArticleCard } from "@/components/article-card";
 import { NewsletterCta } from "@/components/newsletter-cta";
 import { featuredArticle, latestAnalysis } from "@/lib/content";
 
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "SwissCapital.news",
+    description: "Intelligence on capital, technology, and global systems.",
+    url: "/",
+    siteName: "SwissCapital.news",
+    locale: "en_US",
+    type: "website",
+  },
+};
+
 export default function Home() {
   const leadStory = featuredArticle;
   const activeTopics = Array.from(new Set(latestAnalysis.map((article) => article.topic)));
-  const currentFocus = latestAnalysis.filter((article) => article.slug !== leadStory.slug).slice(0, 2);
+  const currentFocus = latestAnalysis.filter((article) => article.slug !== leadStory.slug).slice(0, 3);
   const foundational = latestAnalysis
     .filter((article) => !currentFocus.some((focus) => focus.slug === article.slug) && article.slug !== leadStory.slug)
     .slice(0, 4);
@@ -41,7 +56,7 @@ export default function Home() {
             </Link>
           </div>
 
-          <div className="mt-7 grid gap-5 md:grid-cols-2">
+          <div className="mt-7 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
             {currentFocus.map((article) => (
               <ArticleCard key={article.slug} article={article} />
             ))}

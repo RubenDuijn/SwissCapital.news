@@ -93,7 +93,7 @@ export const featuredArticle =
 export const latestAnalysis: Article[] = [
   featuredArticle,
   ...loadedArticles.filter((article) => article.slug !== featuredArticle.slug),
-];
+].sort((a, b) => parsePublishedDate(b.publishedAt) - parsePublishedDate(a.publishedAt));
 
 export function getArticleBySlug(slug: string) {
   return latestAnalysis.find((article) => article.slug === slug);

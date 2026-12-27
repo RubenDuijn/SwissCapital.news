@@ -71,8 +71,13 @@ Test homepage and article URLs:
 - `https://swisscapital.news/articles/{slug}`
 
 Expected result:
-
 - HTTP 200 for each published article slug.
+
+For a local production-build regression check, start `npm run start` after
+`npm run build`, then run `node --test tests/publication.test.mjs` in another
+terminal. Set `PUBLICATION_TEST_BASE_URL` if the server is not at
+`http://127.0.0.1:3000`. This checks latest and archive ordering, sitemap
+coverage, canonical URLs and social images against the published JSON files.
 
 ## 8. If still 404
 

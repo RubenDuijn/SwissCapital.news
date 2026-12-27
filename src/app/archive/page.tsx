@@ -3,9 +3,28 @@ import Link from "next/link";
 import { ArticleCard } from "@/components/article-card";
 import { latestAnalysis } from "@/lib/content";
 
+const description = "Archive of SwissCapital.news analysis and strategic essays.";
+
 export const metadata: Metadata = {
   title: "Archive",
-  description: "Archive of SwissCapital.news analysis and strategic essays.",
+  description,
+  alternates: {
+    canonical: "/archive",
+  },
+  openGraph: {
+    title: "Archive | SwissCapital.news",
+    description,
+    url: "/archive",
+    siteName: "SwissCapital.news",
+    type: "website",
+    images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "SwissCapital.news" }],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Archive | SwissCapital.news",
+    description,
+    images: ["/opengraph-image"],
+  },
 };
 
 type ArchivePageProps = {
